@@ -64,7 +64,7 @@ churn-prediction-ecommerce/
 ├── README.md
 ├── requirements.txt
 ├── data/
-│   └── ecommerce_sales.csv
+│   └── ecommerce_dataset.csv
 ├── notebooks/
 │   └── churn_analysis.ipynb
 └── images/
