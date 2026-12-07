@@ -14,7 +14,7 @@ Predicting which customers are likely to churn using transaction-level e-commerc
 - 416 unique customers (330 repeat, 86 new)
 - `Revenue` and `Profit` were cleaned by removing the ₹ symbol and commas, then converted to numeric values.
 
-Data file: [`data/ecommerce_sales.csv`](data/e-commerce_dataset.csv)
+Data file: [`data/e-commerce_dataset.csv`](data/e-commerce_dataset.csv)
 
 ## Churn Definition
 
