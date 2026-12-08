@@ -2,10 +2,6 @@
 
 An exploratory analysis of e-commerce orders in 2026, followed by a cautious churn model. The project tests four hypotheses about revenue, order value, seasonality and churn, and reports the model's limits honestly.
 
-## Status
-
-Version 2. This version replaces the earlier rule-based churn label and the earlier accuracy-based claims. Several results are pending a re-run after one customer was excluded (see "Pending Items").
-
 ## Key Findings
 
 - **Revenue concentration:** Electronics produces 62.9% of category revenue (₹5.87 crore of ₹9.35 crore).
