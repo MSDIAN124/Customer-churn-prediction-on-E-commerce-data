@@ -91,7 +91,7 @@ churn-analysis-ecommerce/
 │   ├── churn_distribution.png
 │   └── confusion_matrix.png
 └── report/
-    └── Customer_Churn_Analysis_Report_v2.docx
+    └── Customer_Churn_Analysis_Report.docx
 ```
 
 ## How to Run
